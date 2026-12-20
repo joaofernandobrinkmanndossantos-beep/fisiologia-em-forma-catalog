@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-20T12:16:26Z",
+  "generatedAt": "2026-12-20T17:24:10Z",
   "channelId": "UC2keXOkFG0AjmXUdGtLes-A",
   "channelTitle": "Fisiologia Em Forma",
   "videos": [
+    {
+      "id": "rBLfQBs5VgM",
+      "title": "Sizígia #space #universe #stars",
+      "description": "",
+      "publishedAt": "2026-12-20T12:24:06Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rBLfQBs5VgM/maxresdefault.jpg",
+      "durationSeconds": 11,
+      "isShort": true,
+      "primaryCategory": "Ciência • Astronomia",
+      "tags": [],
+      "score": 95
+    },
     {
       "id": "VFcGXrK7QTE",
       "title": "Stars #space #universe #stars #nasa #cosmos",
